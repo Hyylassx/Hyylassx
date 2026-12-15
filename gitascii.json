@@ -1,0 +1,153 @@
+{
+  "username": "Hyylassx",
+  "widgets": [
+    {
+      "widgetId": "asciiprofile-info",
+      "name": "Asciiprofile-info Widget",
+      "position": {
+        "x": 0,
+        "y": 116
+      },
+      "size": {
+        "width": 380,
+        "height": 210
+      },
+      "config": {
+        "accentColor": "#c9a227",
+        "showTitle": true,
+        "hideDecorations": false,
+        "showNow": true
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 2,
+      "instanceId": "widget_1797307156081_1"
+    },
+    {
+      "widgetId": "codeweb-showcase-cards",
+      "name": "Codeweb-showcase-cards Widget",
+      "position": {
+        "x": 0,
+        "y": 586
+      },
+      "size": {
+        "width": 800,
+        "height": 220
+      },
+      "config": {},
+      "locked": false,
+      "visible": true,
+      "zIndex": 6,
+      "instanceId": "widget_1797307156081_5"
+    },
+    {
+      "widgetId": "asciiprofile-heatmap",
+      "name": "Asciiprofile-heatmap Widget",
+      "position": {
+        "x": 0,
+        "y": 826
+      },
+      "size": {
+        "width": 800,
+        "height": 204
+      },
+      "config": {
+        "accentColor": "#c9a227"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 7,
+      "instanceId": "widget_1797307156081_6"
+    },
+    {
+      "widgetId": "readme-quotes",
+      "name": "Readme-quotes Widget",
+      "position": {
+        "x": 0,
+        "y": 1050
+      },
+      "size": {
+        "width": 800,
+        "height": 110
+      },
+      "config": {
+        "hideBorder": true
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 8,
+      "instanceId": "widget_1797307156081_7"
+    },
+    {
+      "widgetId": "contribution-snake",
+      "name": "Contribution-snake Widget",
+      "position": {
+        "x": 0,
+        "y": 1180
+      },
+      "size": {
+        "width": 800,
+        "height": 220
+      },
+      "config": {},
+      "locked": false,
+      "visible": true,
+      "zIndex": 9,
+      "instanceId": "widget_1797307156081_8"
+    },
+    {
+      "instanceId": "widget_8c9e0965-152e-41ef-8fc2-edc4fdf13206",
+      "widgetId": "surveillance-loadout",
+      "name": "Surveillance-loadout Widget",
+      "position": {
+        "x": 0,
+        "y": 374
+      },
+      "size": {
+        "width": 800,
+        "height": 200
+      },
+      "config": {
+        "accentColor": "#55ffff",
+        "customTitle": "Daily Loadout"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 9
+    },
+    {
+      "instanceId": "widget_3ab06742-f1c6-4ec9-8e6e-bda42675e09f",
+      "widgetId": "github-readme-stats",
+      "name": "Github-readme-stats Widget",
+      "position": {
+        "x": 380,
+        "y": 116
+      },
+      "size": {
+        "width": 390,
+        "height": 210
+      },
+      "config": {},
+      "locked": false,
+      "visible": true,
+      "zIndex": 7
+    }
+  ],
+  "globalStyles": {
+    "backgroundColor": "#0b0d10",
+    "textColor": "#e5e2d8",
+    "accentColor": "#c9a227",
+    "borderColor": "#2a2a2a",
+    "fontFamily": "'JetBrains Mono', monospace",
+    "borderRadius": 0,
+    "padding": 24,
+    "themeMode": "dark",
+    "templateStyle": "dossier"
+  },
+  "templateId": "dossier",
+  "profileSlug": "default",
+  "metadata": {
+    "revision": "rev_1797307359720_lewa4",
+    "updatedAt": "2026-12-15T04:02:43.760Z"
+  }
+}
